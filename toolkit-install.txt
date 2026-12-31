@@ -1,0 +1,15 @@
+Thu Dec 31 06:27:14 UTC 2026
+npx --yes skills@1.13.1 add aws/agent-toolkit-for-aws/skills --skill aws-amplify --agent codex --copy --yes
+Source: https://github.com/aws/agent-toolkit-for-aws.git (skills)
+Selected 1 skill: aws-amplify
+universal: Codex
+Installation complete
+Installed 1 skill
+✓ aws-amplify (copied)
+./.agents/skills/aws-amplify
+Thu Dec 31 06:27:23 UTC 2026
+
+Verification
+All 99 installed files have identical SHA-256 hashes to the official AWS skill files at the pinned revision.
+https://github.com/aws/agent-toolkit-for-aws/tree/aab2ced90d3e14d020b6d8924112920268eceb08/skills/core-skills/aws-amplify
+Project-only installation in isolated HOME, AWS config, npm cache, and temporary directory. No account login or cloud resources.

@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{font:16px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#162e2d;background:#f4f5ee;--ink:#143e39;--soft:#5c6b68;--line:#dde3dc;--green:#11775f}
+body,h1,h2,p{margin:0}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #c9d4cb;border-radius:9px;min-height:40px;padding:7px 12px;font-size:14px}
+button{font-weight:600;cursor:pointer}button:hover{background:#e8f6e7}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus,select:focus{outline:3px solid #dfa151;outline-offset:2px}
+button.primary,.try{background:var(--ink);color:white;border-color:var(--ink)}.primary:hover,.try:hover{background:#086755}.wrap{width:min(1100px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line);padding:15px 0}.row,.actions,.key,.line,.axis,.grid{display:flex;align-items:center}.row,.axis{justify-content:space-between;gap:12px}
+.logo{font-size:21px;letter-spacing:-.8px;display:flex;align-items:center;gap:9px}.logo span{font-size:27px;line-height:1;color:var(--green)}
+.actions{gap:8px}.title{padding:33px 0 25px}.eyebrow{font:bold 11px/1.5 ui-monospace,monospace;letter-spacing:.09em;color:var(--green)}
+h1{font-size:clamp(33px,4vw,48px);line-height:1.12;letter-spacing:-.05em;margin:5px 0;overflow-wrap:anywhere}h2{font-size:22px;line-height:1.2;letter-spacing:-.7px}
+#description,.editor p,.bottom p,.summary p,#settings p{font-size:14px;color:var(--soft)}#description,.summary p{white-space:pre-wrap}.title button,.editor button{flex-shrink:0}
+.card,#settings{background:white;border:1px solid var(--line);border-radius:17px;padding:25px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,29%);gap:16px}
+.score{text-align:right}.score b{font-size:23px;line-height:1.1;letter-spacing:-.8px}small{display:block;font-size:12px;color:var(--soft)}.caption{width:132px;flex-shrink:0;overflow-wrap:anywhere;font-size:15px}.caption small{font-variant-numeric:tabular-nums}.line{gap:12px;padding:4px 0}
+.line:first-child{padding:17px 0 8px}.line:first-child .caption,.axis{font-size:11px;color:var(--soft);font-variant-numeric:tabular-nums}.axis{gap:0;flex:1}.grid{display:grid;gap:3px;flex:1}.grid span{height:33px;border-radius:4px;background:#f2f3f0}.grid .on,.key span:first-child:before{background:var(--green)}.grid .free,.key span:nth-child(2):before{background:#c9e9d8}
+.grid .gap,.key span:last-child:before{background:repeating-linear-gradient(120deg,#ed884f 0 4px,#fcb784 4px 8px)}.line:last-child{border-top:1px solid var(--line);padding-top:12px;margin-top:10px}.grid .ok{background:#e4ebe6}
+.key{font-size:12px;gap:17px;margin-top:17px;color:var(--soft);flex-wrap:wrap}.key span:before{content:"";height:11px;width:11px;display:inline-block;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#next{background:#ffebd6;border-color:#f2cfb0;overflow-wrap:anywhere;align-self:stretch;line-height:1.45}
+#next .eyebrow{color:#8f471f}#next h2{font-size:32px;letter-spacing:-1.3px;margin:8px 0 14px}#next p:not(.eyebrow){font-size:15px}#next .issue{font-size:14px!important;font-weight:600}#next .question{border-top:1px solid #e3c2a6;margin:20px 0 6px;padding-top:18px;font-size:18px!important;font-weight:600}
+#next .try{margin:20px 0 8px;width:100%;min-height:46px}#next.all{background:#d9f0d0;border-color:#bfdcb6}#next.all .eyebrow{color:#16603b}
+#people{margin-top:17px}.person,#settings:not([hidden]){display:grid;grid-template-columns:1.5fr repeat(3,1fr) 44px;gap:13px;align-items:end;margin-top:12px}.editor{margin-top:16px}.editor p{margin-top:6px}
+label{font-size:12px;font-weight:600;color:#425c55}select,input{display:block;width:100%;margin-top:4px;font-weight:400;color:#172e2b}input{min-width:0}select{padding-left:7px}
+.remove{font-size:20px;height:40px;padding:0}.remove:hover{background:#fae0d5;color:#872d13}
+#settings:not([hidden]){grid-template-columns:1.8fr repeat(3,1fr);margin:0 0 16px}#settings p{grid-column:1/-1}
+.summary{padding:24px 2px}.summary p{margin-top:12px;line-height:1.8;overflow-wrap:anywhere}.bottom{border-top:1px solid #cbd4c8;padding:15px 0 34px}.bottom button{flex-shrink:0}
+output:not(:empty){display:block;text-align:center;padding:12px;background:#e8f6e7;color:#13492f}
+@media(max-width:910px){.layout{grid-template-columns:1fr}#next .try{max-width:300px}.person{grid-template-columns:1fr 1fr 1fr 45px}.person label:first-child{grid-column:1/4}.remove{grid-column:4;grid-row:1}.person label:last-of-type{grid-column:3/5}.person{border-top:1px solid var(--line);padding-top:10px}}
+@media(max-width:630px){header{padding:11px 0}.wrap{width:94%}.logo{font-size:18px;gap:3px}.actions{gap:3px}.actions button{padding:6px 8px;font-size:12px}.title{padding:23px 0 18px}#description{font-size:12px}.title .eyebrow{font-size:9px}.row{gap:7px;flex-wrap:wrap}.card,#settings{padding:16px}.caption{width:86px;font-size:13px}.caption small{font-size:10px}.line{gap:5px}.grid{gap:2px}.grid span{height:27px}.key{font-size:11px;gap:8px}.score b{font-size:18px}.score small{font-size:11px}.axis{font-size:10px}h2{font-size:19px}.person{gap:7px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 35px 38px}input,select{font-size:14px;padding:6px 2px}#settings:not([hidden]){grid-template-columns:1fr 1fr}.editor .row{gap:12px}.bottom{gap:12px}}
+@media print{body{background:white}header,.editor,button,#settings,.bottom,output,.question,.question+p,#next small{display:none!important}.wrap{width:100%}.title{padding-top:0}.layout{display:block}.card{break-inside:avoid;margin-bottom:12px}.grid span,.key span:before{print-color-adjust:exact;-webkit-print-color-adjust:exact}.summary{padding:6px}#next h2{font-size:19px}}
+.axis{position:relative;height:18px}.axis span{position:absolute;transform:translateX(-50%)}.axis span:last-child{transform:translateX(-100%)}.axis span:first-child{transform:none}
+@media(max-width:630px){.axis span:not(:first-child):not(:last-child):nth-child(even){display:none}}
+@media(max-width:599px){.axis span:not(:first-child):not(:last-child):nth-child(even){display:block}}
+@media(max-width:379px){.axis span:not(:first-child):not(:last-child){display:none!important}header .row{justify-content:center}}

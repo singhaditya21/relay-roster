@@ -1,0 +1,16 @@
+# Upload only the static site sources and the tests used during the build.
+/*
+!/index.html
+!/style.css
+!/engine.js
+!/scenarios.js
+!/app.js
+!/amplify.jsonc
+!/package.json
+!/package-lock.json
+!/build.cjs
+!/preflight.cjs
+!/engine.test.js
+!/scenarios.test.js
+!/changes.test.js
+!/release.test.js

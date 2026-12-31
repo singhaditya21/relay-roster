@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Relay Roster · Volunteer coverage</title>
+<!-- STYLE -->
+</head>
+<body>
+<header><div class="wrap row"><b class="logo"><span aria-hidden="true">◩</span> Relay Roster</b><div class="actions"><button id="undo" disabled>Undo</button><button id="save">Save plan ↓</button><button class="primary" id="print">Print</button></div></div></header>
+<main class="wrap">
+<div class="title row"><div><p class="eyebrow">VOLUNTEER COORDINATION / SINGLE DAY</p>
+<h1 id="name">Cooling room</h1><p id="description"></p></div>
+<button id="setup" aria-expanded="false" aria-controls="settings">Edit event</button></div>
+<section id="settings" hidden>
+<label>Event name<input id="eventName" maxlength="48" type="text" value="Cooling room"></label>
+<label>Start time<select id="start" aria-describedby="eventHelp"></select></label>
+<label>Event duration<select id="duration" aria-describedby="eventHelp"></select></label>
+<label>People needed<select id="need"><option value="1">1 at a time</option><option value="2" selected>2 at a time</option></select></label>
+<p id="eventHelp">Changing the start moves all hours. Shortening the event keeps the original availability. Only hours inside the event count.</p></section>
+<div class="layout">
+<section class="chart card"><div class="row"><div><p class="eyebrow" id="kind">DRAFT ROSTER</p><h2>Shift coverage</h2></div>
+<div class="score" aria-live="polite" id="score"></div></div>
+<div id="roster"></div>
+<div class="key"><span>Assigned</span><span>Also available</span><span>Unfilled</span></div>
+</section>
+<aside class="card" id="next" aria-label="Proposed next step" aria-live="polite"></aside>
+</div>
+<section class="card editor"><div class="row"><div><h2>Volunteer availability</h2><p id="volunteerHelp">One continuous shift each. Set hours and a maximum shift to include a new volunteer.</p></div><button id="add">+ Add person</button></div>
+<div id="people"></div></section>
+<section class="summary"><h2>Handover notes</h2><p id="notes"></p></section>
+<div class="bottom row"><p id="privacy">Fictional example. Nothing leaves this browser. Save a copy before closing.</p><button id="reset">Restore example</button></div>
+<output id="notice" role="status"></output>
+</main>
+<!-- APP -->
+</body></html>

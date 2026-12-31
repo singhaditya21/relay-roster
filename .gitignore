@@ -1,0 +1,8 @@
+dist/
+.agents/
+node_modules/
+.env*
+.secrets/
+.DS_Store
+
+dist-previews/
